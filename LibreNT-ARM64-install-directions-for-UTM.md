@@ -16,7 +16,7 @@ These directions are for installing LibreNT ARM64 in UTM.
 1) Go to https://libernt.com/download/.
 2) Go to the ARM64 section and download the installer ISO by clicking on the "Installer ISO" box.
 
-<img width="500" height="283" alt="download area" src="https://github.com/user-attachments/assets/8c9772d7-85f0-4422-83e7-69e4a95f58f3" />
+<img width="700" height="396" alt="download area" src="https://github.com/user-attachments/assets/8c9772d7-85f0-4422-83e7-69e4a95f58f3" />
 
 3) Double-click on the zip file that downloads to expand the iso file.
 
