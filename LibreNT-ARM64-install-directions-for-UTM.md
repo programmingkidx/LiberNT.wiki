@@ -125,38 +125,21 @@ Note: The virtual hard drive image file will not take up the specified size on y
 <img width="700" height="576" alt="image" src="https://github.com/user-attachments/assets/362cc59e-b87d-4378-bf97-94901fb84e57" />
 
 
+20) In the LibreNT Setup window push the "Next".
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-16) In the LibreNT Setup window push the "Next".
-
-17) In the "Where do you want to install LibreNT?" window you should see an option called "Drive 0 Unallocated Space". 
+21) In the "Where do you want to install LibreNT?" window you should see an option called "Drive 0 Unallocated Space". 
 Note: If you don't see this option my may have forgotten to do step 16. Simply go back to steps 14 to 17 to fix this issue.
 
-18) Push the "Next" button.
+22) Push the "Next" button.
 
-19) Push the "OK" button on the dialog that displays.
+23) Push the "OK" button on the dialog that displays.
 
-20) In the "Name your computer and create your account" window enter your information and push the "Next" button.
+24) In the "Name your computer and create your account" window enter your information and push the "Next" button.
 
-21) In the "Ready to Install" window check the checkbox and then push the "Install" button. 
+25) In the "Ready to Install" window check the checkbox and then push the "Install" button. 
 Note: This step will install all the files needed to boot LibreNT from the virtual hard drive.
 
-22) To prevent the installer ISO file booting up in the VM again click on the "Drive Image Options" button at the top of the window.
+26) To prevent the installer ISO file booting up in the VM again click on the "Drive Image Options" button at the top of the window.
 
 
 
@@ -176,13 +159,13 @@ Note: This step will install all the files needed to boot LibreNT from the virtu
 
 
 
-23) Select "CD/DVD (ISO) Image (USB): bootcd.iso" → Eject.
+27) Select "CD/DVD (ISO) Image (USB): bootcd.iso" → Eject.
 
-24) Click on the "Restart" button in the installer window.
+28) Click on the "Restart" button in the installer window.
 
-25) Once LibreNT is done restarting a new window will appear asking you to select which components to install. Push the "Next" button.
+29) Once LibreNT is done restarting a new window will appear asking you to select which components to install. Push the "Next" button.
 
-26) The next window will show components being installed. Once that is done you be asked to install device drivers for new hardware. Push the "Next" button. 
+30) The next window will show components being installed. Once that is done you be asked to install device drivers for new hardware. Push the "Next" button. 
 Note: LibreNT at the top of this writing does not support all devices this virtualization software provides. It is normal to see installations fail.
 
 LibreNT should be ready to use now.
