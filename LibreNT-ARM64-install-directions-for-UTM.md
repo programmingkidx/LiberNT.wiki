@@ -24,6 +24,7 @@ These directions are for installing LibreNT ARM64 in UTM.
 1) Open UTM.
 2) In the Window that appears click on the "Create a New Virtual Machine" button.
 
+<img width="734" height="543" alt="image" src="https://github.com/user-attachments/assets/f63ad2ab-b6b0-4d20-87b2-90092cd7bfbc" />
 
 
 
@@ -41,7 +42,7 @@ These directions are for installing LibreNT ARM64 in UTM.
 
 
 3) In the next window that appears you have the option to emulate or virtualize.
- 
+<img width="288" height="328" alt="image" src="https://github.com/user-attachments/assets/1272c644-242b-4afb-abe4-6a8ce6c49714" />
 
 
 
