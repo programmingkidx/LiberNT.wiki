@@ -16,7 +16,7 @@ Download LibreNT for ARM64
 1) Go to https://libernt.com/download/.
 2) Go to the ARM64 section and download the installer ISO by clicking on the "Installer ISO" box.
 
-<img width="1540" height="874" alt="download area" src="https://github.com/user-attachments/assets/8c9772d7-85f0-4422-83e7-69e4a95f58f3" />
+<img width="500" height="283" alt="download area" src="https://github.com/user-attachments/assets/8c9772d7-85f0-4422-83e7-69e4a95f58f3" />
 
 
 
