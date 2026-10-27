@@ -140,24 +140,7 @@ Note: If you don't see this option my may have forgotten to do step 16. Simply g
 Note: This step will install all the files needed to boot LibreNT from the virtual hard drive.
 
 26) To prevent the installer ISO file booting up in the VM again click on the "Drive Image Options" button at the top of the window.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<img width="700" height="576" alt="image" src="https://github.com/user-attachments/assets/a6cd480b-963e-433d-be26-325658508cb8" />
 
 27) Select "CD/DVD (ISO) Image (USB): bootcd.iso" → Eject.
 
