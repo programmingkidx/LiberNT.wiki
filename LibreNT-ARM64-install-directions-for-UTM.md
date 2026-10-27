@@ -72,14 +72,14 @@ If you are using a x86_64 Mac then you would have to select the "Emulate" button
 
 4) The next window will be able to select an operating system. I suggest you push the "Other" button.
 
-5) In the next window to show up you want to have this setup:
-Boot Device: CD/DVD Image
+5) In the next window to show up you want to have this setup:<br>
+Boot Device: CD/DVD Image<br>
 Boot ISO Image: bootcd.iso
 
 6) Push the "Continue" button.
 
-7) In the window called Hardware set these values:
-Memory: 4096 MiB
+7) In the window called Hardware set these values:<br>
+Memory: 4096 MiB<br>
 CPU Cores: 4
 
 Note: These values will depend on your usage. 
@@ -101,6 +101,7 @@ Note: The virtual hard drive image file will not take up the specified size on y
 
 15) In the new window that appears select the "VirtIO Drive".
 
+<img width="500" height="288" alt="image" src="https://github.com/user-attachments/assets/bf1bb52c-5d7b-490f-943a-cc2bf1191581" />
 
 
 
