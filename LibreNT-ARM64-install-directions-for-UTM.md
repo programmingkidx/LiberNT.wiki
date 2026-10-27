@@ -101,7 +101,7 @@ Note: The virtual hard drive image file will not take up the specified size on y
 
 15) In the new window that appears select the "VirtIO Drive".
 
-<img width="500" height="288" alt="image" src="https://github.com/user-attachments/assets/bf1bb52c-5d7b-490f-943a-cc2bf1191581" />
+<img width="700" height="403" alt="image" src="https://github.com/user-attachments/assets/bf1bb52c-5d7b-490f-943a-cc2bf1191581" />
 
 
 
@@ -122,6 +122,7 @@ Note: The virtual hard drive image file will not take up the specified size on y
 18) In the main window start your LibreNT VM by pushing the round circle button with the triangle in it.
 
 19) You should be seeing a new window show up with LibreNT booting next. 
+<img width="700" height="576" alt="image" src="https://github.com/user-attachments/assets/362cc59e-b87d-4378-bf97-94901fb84e57" />
 
 
 
