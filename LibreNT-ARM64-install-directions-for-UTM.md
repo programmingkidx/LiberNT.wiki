@@ -1,45 +1,26 @@
 These directions are for installing LibreNT ARM64 in UTM.
 
-Notes:
+## Notes
 - LibreNT ARM64 version used on 10-25-2026.
 - UTM 4.6.4 used for virtualization software.
 - Apple M1 CPU used on host computer.
 - Mac OS 12.3 used on host computer.
 
-Download UTM
+## Download UTM
 1) Go to https://getutm.app/.
 2) Click on the download button.
 3) Open the downloaded dmg file by double-clicking on it.
 4) In the window that opens you should see the UTM application. Simply drag it into the Applications folder to install it.
 
-Download LibreNT for ARM64
+## Download LibreNT for ARM64
 1) Go to https://libernt.com/download/.
 2) Go to the ARM64 section and download the installer ISO by clicking on the "Installer ISO" box.
 
 <img width="500" height="283" alt="download area" src="https://github.com/user-attachments/assets/8c9772d7-85f0-4422-83e7-69e4a95f58f3" />
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 3) Double-click on the zip file that downloads to expand the iso file.
 
-Setup UTM VM
+## Setup UTM VM
 1) Open UTM.
 2) In the Window that appears click on the "Create a New Virtual Machine" button.
 
@@ -203,5 +184,5 @@ Note: LibreNT at the top of this writing does not support all devices this virtu
 
 LibreNT should be ready to use now.
 
-Limitations:
+## Limitations
 - LibreNT does not seem to support video resolution switching or 3D acceleration at this time.
