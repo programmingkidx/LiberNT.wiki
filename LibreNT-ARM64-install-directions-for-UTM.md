@@ -155,3 +155,6 @@ LibreNT should be ready to use now.
 
 ## Limitations
 - LibreNT does not seem to support video resolution switching or 3D acceleration at this time.
+
+## Links
+- [Clang 23](https://github.com/mstorsjo/llvm-mingw/releases/download/20261020/llvm-mingw-20261020-ucrt-aarch64.zip) 
